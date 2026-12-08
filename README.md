@@ -1,3 +1,15 @@
-"# Mon poste de Data Analyst" 
-"" 
-"DÇpìt de vÇrification de mon environnement de travail." 
+\# Mon poste de Data Analyst
+
+
+D√©p√¥t de v√©rification de mon environnement de travail.
+
+
+
+\## Outils install√©s
+
+
+
+\- Terminal : CMD et Git Bash
+
+\- Git : version 2.56.1.windows.2
+
