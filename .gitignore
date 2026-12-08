@@ -1,0 +1,25 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Notebooks : points de sauvegarde automatiques
+.ipynb_checkpoints/
+
+# Secrets et configuration locale
+.env
+*.key
+
+# Données confidentielles ou volumineuses (à ne jamais publier)
+donnees/prive/
+
+# Brouillons personnels
+notes.txt
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
